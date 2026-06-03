@@ -1,0 +1,190 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#f8fafc;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0f172a;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+padding:80px;
+background:linear-gradient(
+135deg,
+#1e3a8a,
+#7c3aed);
+}
+
+.hero-text{
+max-width:500px;
+color:white;
+}
+
+.hero-text h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.hero button{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+font-weight:600;
+cursor:pointer;
+}
+
+.hero-img img{
+width:500px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+/* PRODUCTOS */
+
+.productos{
+padding:80px;
+text-align:center;
+}
+
+.productos h2{
+margin-bottom:40px;
+font-size:40px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:320px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 25px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+/* FORMULARIO */
+
+.registro{
+padding:80px;
+display:flex;
+justify-content:center;
+}
+
+.formulario{
+width:600px;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 5px 30px rgba(0,0,0,.1);
+}
+
+.formulario h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input{
+padding:15px;
+border:1px solid #d1d5db;
+border-radius:10px;
+}
+
+button{
+cursor:pointer;
+}
+
+form button{
+background:#2563eb;
+color:white;
+border:none;
+padding:15px;
+border-radius:10px;
+font-size:16px;
+}
+
+.oculto{
+display:none;
+}
+
+#info{
+padding:60px;
+text-align:center;
+background:#dbeafe;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}

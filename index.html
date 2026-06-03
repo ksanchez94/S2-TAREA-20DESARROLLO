@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechStore</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        TECHSTORE
+    </div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Registro</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+            Tecnología para el futuro
+        </h1>
+
+        <p>
+            Encuentra los mejores dispositivos para estudiar,
+            trabajar y divertirte.
+        </p>
+
+        <button id="mostrarInfo">
+            Conocer más
+        </button>
+
+    </div>
+
+    <div class="hero-img">
+
+        <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?w=900"
+        alt="Tecnología">
+
+    </div>
+
+</section>
+
+<section class="productos">
+
+    <h2>Productos Destacados</h2>
+
+    <div class="cards">
+
+        <article class="card">
+
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500">
+
+            <h3>Laptop Gamer</h3>
+
+            <p>Alto rendimiento para cualquier tarea.</p>
+
+        </article>
+
+        <article class="card">
+
+            <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500">
+
+            <h3>Mouse RGB</h3>
+
+            <p>Precisión y comodidad.</p>
+
+        </article>
+
+        <article class="card">
+
+            <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500">
+
+            <h3>Teclado Mecánico</h3>
+
+            <p>Experiencia profesional.</p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section id="info" class="oculto">
+
+    <article>
+
+        <h2>¿Por qué elegir TechStore?</h2>
+
+        <p>
+            Ofrecemos calidad, garantía y soporte técnico especializado.
+        </p>
+
+    </article>
+
+</section>
+
+<section class="registro">
+
+<article class="formulario">
+
+<h2>Registro de Usuario</h2>
+
+<form id="formulario"
+action="procesar.php"
+method="POST">
+
+<input type="text"
+id="nombre"
+placeholder="Nombre completo"
+required>
+
+<input type="email"
+placeholder="Correo electrónico"
+required>
+
+<input type="password"
+id="password"
+placeholder="Contraseña"
+required>
+
+<input type="number"
+placeholder="Edad"
+required>
+
+<div class="radio">
+
+<input type="radio"
+name="genero"
+required>
+
+Masculino
+
+<input type="radio"
+name="genero">
+
+Femenino
+
+</div>
+
+<div class="check">
+
+<input type="checkbox"
+required>
+
+Acepto términos y condiciones
+
+</div>
+
+<button type="submit">
+
+Registrarme
+
+</button>
+
+</form>
+
+</article>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 TechStore | Proyecto HTML CSS JS
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
